@@ -1,0 +1,16 @@
+# This is a basic workflow to help you get started with Actions
+
+    name: My First Workflow
+
+    on: [push] # Trigger on every push to the repository
+
+    jobs:
+      build-and-test:
+        runs-on: ubuntu-latest # Specify the runner environment
+
+        steps:
+          - name: Checkout repository code
+            uses: actions/checkout@v4 # Action to clone the repository
+
+          - name: Say Hello
+            run: echo "Hello from GitHub Actions!" # Simple shell command
